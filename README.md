@@ -54,7 +54,7 @@ Controller → Service → Repository → PostgreSQL
 
 ### 1. Clonar el repositorio
 
-    git clone URL_DEL_REPOSITORIO
+    git clone https://github.com/Madee2004/cine-backend
     cd cine-backend
 
 ### 2. Instalar las dependencias
@@ -109,9 +109,13 @@ Para utilizar un endpoint protegido, enviar el encabezado:
 | 404 | Recurso no encontrado |
 | 409 | Conflicto de registro |
 
+## Evidencia de funcionamiento
+
+![Documentación Scalar](evidencias/scalar.png)
+
 ## Autor
 
-Nombre: COMPLETAR NOMBRE
+Nombre: Aguilar Morejón Camila Madeleine
 
 Materia: TAW-251 — Desarrollo Web Backend
 

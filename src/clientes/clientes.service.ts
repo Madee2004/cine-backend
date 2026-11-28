@@ -14,7 +14,7 @@ export class ClientesService {
   constructor(
     @InjectRepository(Cliente)
     private readonly clienteRepository: Repository<Cliente>,
-  ) {}
+  ) { }
 
   async create(
     createClienteDto: CreateClienteDto,
@@ -30,10 +30,17 @@ export class ClientesService {
     return await this.clienteRepository.find();
   }
 
+
+
   async findOne(id: number): Promise<Cliente> {
     const cliente = await this.clienteRepository.findOne({
       where: {
         idCliente: id,
+      },
+      relations: {
+        boletos: {
+          funcion: true,
+        },
       },
     });
 
@@ -45,6 +52,8 @@ export class ClientesService {
 
     return cliente;
   }
+
+
 
   async update(
     id: number,
